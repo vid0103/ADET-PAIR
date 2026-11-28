@@ -22,6 +22,7 @@ namespace David.Controllers
                 Course = "Bachelor of Science in Computer Science",
                 Block = "BSCS 2-2",
                 University = "Polytechnic University of the Philippines - Sta. Mesa, Manila",
+                Scholar = "DOST - SEI - Undergraduate - Scholar",
                 Email = "justinianodavid0104@gmail.com",
                 Github = "vid0103",
                 Discord = "vid_0103",

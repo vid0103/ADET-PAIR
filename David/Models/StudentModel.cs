@@ -28,6 +28,8 @@ namespace David.Models
 
         public String University { get; set; } = string.Empty;
 
+        public String Scholar { get; set; } = string.Empty;
+
         public String Email { get; set; } = string.Empty;
 
         public String Github { get; set; } = string.Empty;
