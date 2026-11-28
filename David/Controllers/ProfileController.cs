@@ -32,5 +32,9 @@ namespace David.Controllers
 
             return View(student);
         }
+        public IActionResult Rafael()
+        {
+            return View();
+        }
     }
 }
