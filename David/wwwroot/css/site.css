@@ -1,0 +1,142 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+
+
+
+/*========================================================================================================================*/
+/*  Animated Backgroudn  */
+
+
+body {
+    background-image: linear-gradient(rgba(15, 12, 29, 0.45), rgba(15, 12, 29, 0.45)), url('/images/retrowavebg.gif') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important; /* Keeps the animation still while you scroll */
+    min-height: 100vh;
+}
+
+/*========================================================================================================================*/
+/*  Navbar Formatting  */
+
+.navbar-brand {
+    color: #00f0ff !important;
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+}
+
+.navbar-nav .nav-link {
+    color: #f1f5f9 !important;
+}
+
+/*========================================================================================================================*/
+/*  Border Formatting  */
+
+.profile {
+    border-style: outset;
+    border-width: 8px;
+    border-color: darkslategrey;
+    padding: 30px;
+    background-color: #2f4f4fcc;
+}
+
+.profile-details {
+    border-style: outset;
+    border-width: 8px;
+    border-color: darkslategrey;
+    padding: 30px;
+    background-color: #2f4f4fcc;
+}
+
+.contacts {
+    border-style: outset;
+    border-width: 8px;
+    border-color: darkslategrey;
+    padding: 30px;
+    background-color: #2f4f4fcc;
+}
+
+.interests {
+    border-style: outset;
+    border-width: 8px;
+    border-color: darkslategrey;
+    padding: 30px;
+    background-color: #2f4f4fcc;
+}
+
+.text {
+    border-style: outset;
+    border-width: 8px;
+    border-color: darkslategrey;
+    padding: 30px;
+    background-color: #2f4f4fcc;
+}
+
+hr {
+    color: white;
+}
+
+/*========================================================================================================================*/
+/*  Fonts Formatting  */
+
+h4 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: #ff2a85;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color: #00f0ff;
+}
+
+.label {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: #fde047;
+}
+
+.value {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #f1f5f9;
+}
+
+.block,
+.course,
+.university {
+    font-family: 'Times New Roman', Times, serif;
+    font-size:20px;
+    color: #f1f5f9;
+}

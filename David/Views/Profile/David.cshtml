@@ -1,0 +1,86 @@
+﻿@model David.Models.StudentModel
+
+<!DOCTYPE html>
+
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+<div class="bg-overlay"></div>
+
+<div class="container px-0 mt-4 mb-5">
+    <div class="userprofile">
+        <div class="profile">
+            <h2>@Model.FirstName @(Model.MiddleName[0]). @Model.LastName</h2>
+            <span class="block">@Model.Block</span><br />
+            <span class="course">@Model.Course</span>
+            <p class="university">@Model.University</p>
+        </div>
+
+        <hr />  
+
+        <div class="profile-details">
+            <h4>Profile Details: </h4>
+            <div class="detail-row">
+                <span class="label">Gender:</span>
+                <span class="value">@Model.Gender</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Age:</span>
+                <span class="value">@Model.Age years old</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Birthday:</span>
+                <span class="value">@Model.Birthday</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Address:</span>
+                <span class="value">@Model.Address</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Citizenship:</span>
+                <span class="value">@Model.Citizenship</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Civil Status:</span>
+                <span class="value">@Model.CivilStatus</span>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="contacts">
+            <h4>Contact Information: </h4>
+            <div class="detail-row">
+                <span class="label">Email:</span>
+                <span class="value">@Model.Email</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Discord:</span>
+                <span class="value">@Model.Discord</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Github:</span>
+                <span class="value">@Model.Github</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Contact Number:</span>
+                <span class="value">@Model.ContactNum</span>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="interests">
+            <h4>Interests: </h4>
+            <div class="detail-row">
+                <span class="label">Sports:</span>
+                <span class="value">@Model.Sports</span>
+            </div>
+            <div class="detail-row">
+                <span class="label">Hobbies:</span>
+                <span class="value">@Model.Hobbies</span>
+            </div>
+        </div>
+    </div>
+</div>
